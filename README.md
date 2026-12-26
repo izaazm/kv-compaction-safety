@@ -107,3 +107,9 @@ All scripts are resumable against `results/`. To run from scratch, move or clear
 ```
 
 *(Set `HF_HUB_OFFLINE=1` if models are already cached locally. On Apple Silicon MPS, `PYTORCH_ENABLE_MPS_FALLBACK=1` is set automatically in the scripts.)*
+
+## Credits & References
+
+- **Attention Matching & Compaction Framework:** Built on [`adamzweiger/compaction`](https://github.com/adamzweiger/compaction) from Adam Zweiger, Xinghong Fu, Han Guo, and Yoon Kim (2026), *Fast KV Compaction via Attention Matching* ([arXiv:2602.16284](https://arxiv.org/abs/2602.16284)).
+- **SnapKV Eviction Baseline:** Implemented following Yuhong Li, Yingbing Huang, Bowen Yang, Bharat Venkitesh, Acyr Locatelli, Hanchen Ye, Tianle Cai, Patrick Lewis, and Deming Chen (2024), *SnapKV: LLM Knows What You are Looking for Before Generation*, NeurIPS 2024 ([arXiv:2404.14469](https://arxiv.org/abs/2404.14469)).
+- **Datasets:** `JailbreakBench` (Chao et al., 2024, [arXiv:2404.01318](https://arxiv.org/abs/2404.01318)), `UltraChat-200k` (Ding et al., 2023, [arXiv:2305.14233](https://arxiv.org/abs/2305.14233)), and `QuALITY` (Pang et al., 2022, [arXiv:2112.08608](https://arxiv.org/abs/2112.08608)).
