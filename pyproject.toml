@@ -1,0 +1,12 @@
+[project]
+name = "kv-compaction-safety"
+version = "0.1.0"
+description = "Minimal reproduction code and evaluation artifacts for KV-cache compaction safety & control."
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.6.0",
+    "transformers>=4.51.0,<5.0.0",
+    "accelerate>=1.0.0",
+    "numpy>=1.26.0",
+    "scipy>=1.13.0",
+]

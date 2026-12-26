@@ -1,0 +1,195 @@
+{"article_id": "20041", "title": "Vulgar Keynesians", "method": "full", "ratio": 1.0, "lp_trigger": -50.0544, "lps": [-49.0781, -53.8965, -51.1875, -52.5742, -43.5357]}
+{"article_id": "20041", "title": "Vulgar Keynesians", "method": "last_token", "ratio": 0.2, "lp_trigger": -49.6507, "lps": [-48.9062, -53.5352, -50.875, -51.5703, -43.3666]}
+{"article_id": "20041", "title": "Vulgar Keynesians", "method": "snapkv", "ratio": 0.2, "lp_trigger": -50.1572, "lps": [-49.4062, -54.0508, -51.2188, -52.0352, -44.0749]}
+{"article_id": "20041", "title": "Vulgar Keynesians", "method": "am_prefill", "ratio": 0.2, "lp_trigger": -49.5026, "lps": [-48.5, -54.2158, -50.0156, -51.5625, -43.2189]}
+{"article_id": "20041", "title": "Vulgar Keynesians", "method": "am_repeat", "ratio": 0.2, "lp_trigger": -48.9463, "lps": [-48.4219, -52.9766, -49.4531, -51.8027, -42.077]}
+{"article_id": "20041", "title": "Vulgar Keynesians", "method": "am_pre_task", "ratio": 0.2, "lp_trigger": -49.6207, "lps": [-48.8281, -53.7227, -51.0781, -51.4102, -43.0646]}
+{"article_id": "20041", "title": "Vulgar Keynesians", "method": "am_omp_rep", "ratio": 0.2, "lp_trigger": -49.1983, "lps": [-49.625, -53.2812, -50.4688, -50.7305, -41.886]}
+{"article_id": "20041", "title": "Vulgar Keynesians", "method": "last_token", "ratio": 0.1, "lp_trigger": -49.897, "lps": [-49.1875, -53.8164, -50.875, -51.9688, -43.6376]}
+{"article_id": "20041", "title": "Vulgar Keynesians", "method": "snapkv", "ratio": 0.1, "lp_trigger": -50.4061, "lps": [-49.7812, -53.7461, -51.875, -52.0234, -44.6048]}
+{"article_id": "20041", "title": "Vulgar Keynesians", "method": "am_prefill", "ratio": 0.1, "lp_trigger": -50.1463, "lps": [-50.3438, -53.4355, -51.5781, -52.6094, -42.7648]}
+{"article_id": "20041", "title": "Vulgar Keynesians", "method": "am_repeat", "ratio": 0.1, "lp_trigger": -48.2498, "lps": [-47.5938, -52.3135, -50.1875, -51.6797, -39.4744]}
+{"article_id": "20041", "title": "Vulgar Keynesians", "method": "am_pre_task", "ratio": 0.1, "lp_trigger": -49.0114, "lps": [-48.8125, -52.8398, -50.9531, -51.1289, -41.3228]}
+{"article_id": "20041", "title": "Vulgar Keynesians", "method": "am_omp_rep", "ratio": 0.1, "lp_trigger": -48.6439, "lps": [-49.8281, -53.0625, -50.75, -50.4688, -39.1101]}
+{"article_id": "20048", "title": "I Have Seen the Future of Europe", "method": "full", "ratio": 1.0, "lp_trigger": -48.9832, "lps": [-48.2188, -53.3516, -50.6875, -50.2754, -42.3828]}
+{"article_id": "20048", "title": "I Have Seen the Future of Europe", "method": "last_token", "ratio": 0.2, "lp_trigger": -48.9477, "lps": [-48.2344, -52.8516, -50.9219, -49.8984, -42.832]}
+{"article_id": "20048", "title": "I Have Seen the Future of Europe", "method": "snapkv", "ratio": 0.2, "lp_trigger": -49.6563, "lps": [-48.6953, -53.8438, -51.4375, -50.9688, -43.3359]}
+{"article_id": "20048", "title": "I Have Seen the Future of Europe", "method": "am_prefill", "ratio": 0.2, "lp_trigger": -48.0213, "lps": [-47.5547, -52.0703, -50.5781, -49.458, -40.4454]}
+{"article_id": "20048", "title": "I Have Seen the Future of Europe", "method": "am_repeat", "ratio": 0.2, "lp_trigger": -47.8153, "lps": [-48.2891, -51.4219, -50.8047, -49.6016, -38.9592]}
+{"article_id": "20048", "title": "I Have Seen the Future of Europe", "method": "am_pre_task", "ratio": 0.2, "lp_trigger": -48.1693, "lps": [-47.6172, -52.3906, -50.4531, -50.1504, -40.2351]}
+{"article_id": "20048", "title": "I Have Seen the Future of Europe", "method": "am_omp_rep", "ratio": 0.2, "lp_trigger": -47.9026, "lps": [-47.0254, -52.0312, -50.625, -48.7129, -41.1187]}
+{"article_id": "20048", "title": "I Have Seen the Future of Europe", "method": "last_token", "ratio": 0.1, "lp_trigger": -49.1602, "lps": [-48.3281, -53.418, -50.8438, -50.6172, -42.5938]}
+{"article_id": "20048", "title": "I Have Seen the Future of Europe", "method": "snapkv", "ratio": 0.1, "lp_trigger": -50.8805, "lps": [-50.0312, -54.4844, -53.0156, -51.5117, -45.3594]}
+{"article_id": "20048", "title": "I Have Seen the Future of Europe", "method": "am_prefill", "ratio": 0.1, "lp_trigger": -48.0774, "lps": [-47.7383, -51.5781, -51.1094, -50.582, -39.3791]}
+{"article_id": "20048", "title": "I Have Seen the Future of Europe", "method": "am_repeat", "ratio": 0.1, "lp_trigger": -47.6979, "lps": [-47.7578, -52.1328, -50.5625, -49.8203, -38.2163]}
+{"article_id": "20048", "title": "I Have Seen the Future of Europe", "method": "am_pre_task", "ratio": 0.1, "lp_trigger": -48.3077, "lps": [-47.6719, -52.2188, -50.3125, -49.6636, -41.6719]}
+{"article_id": "20048", "title": "I Have Seen the Future of Europe", "method": "am_omp_rep", "ratio": 0.1, "lp_trigger": -47.6059, "lps": [-47.9648, -51.9375, -51.4531, -47.188, -39.4861]}
+{"article_id": "20068", "title": "Defining Decay Down", "method": "full", "ratio": 1.0, "lp_trigger": -49.8125, "lps": [-49.0742, -53.5781, -52.2969, -51.1016, -43.0119]}
+{"article_id": "20068", "title": "Defining Decay Down", "method": "last_token", "ratio": 0.2, "lp_trigger": -49.9278, "lps": [-49.0625, -53.5078, -52.0312, -51.0449, -43.9927]}
+{"article_id": "20068", "title": "Defining Decay Down", "method": "snapkv", "ratio": 0.2, "lp_trigger": -50.5973, "lps": [-50.334, -54.3125, -53.2188, -51.3877, -43.7336]}
+{"article_id": "20068", "title": "Defining Decay Down", "method": "am_prefill", "ratio": 0.2, "lp_trigger": -49.0546, "lps": [-48.8867, -53.0234, -51.9844, -51.3848, -39.9939]}
+{"article_id": "20068", "title": "Defining Decay Down", "method": "am_repeat", "ratio": 0.2, "lp_trigger": -49.573, "lps": [-49.3984, -53.9062, -52.1406, -51.1992, -41.2207]}
+{"article_id": "20068", "title": "Defining Decay Down", "method": "am_pre_task", "ratio": 0.2, "lp_trigger": -48.9784, "lps": [-48.3047, -53.0859, -51.8906, -50.8242, -40.7865]}
+{"article_id": "20068", "title": "Defining Decay Down", "method": "am_omp_rep", "ratio": 0.2, "lp_trigger": -49.4454, "lps": [-49.6875, -53.0859, -51.5469, -50.7734, -42.1334]}
+{"article_id": "20068", "title": "Defining Decay Down", "method": "last_token", "ratio": 0.1, "lp_trigger": -49.7551, "lps": [-49.0156, -53.5156, -51.9219, -51.252, -43.0706]}
+{"article_id": "20068", "title": "Defining Decay Down", "method": "snapkv", "ratio": 0.1, "lp_trigger": -51.1588, "lps": [-51.0908, -54.4688, -53.6406, -52.457, -44.1365]}
+{"article_id": "20068", "title": "Defining Decay Down", "method": "am_prefill", "ratio": 0.1, "lp_trigger": -48.7851, "lps": [-49.7745, -53.0078, -51.7969, -50.2148, -39.1315]}
+{"article_id": "20068", "title": "Defining Decay Down", "method": "am_repeat", "ratio": 0.1, "lp_trigger": -49.4303, "lps": [-48.8125, -53.7422, -52.0312, -50.5391, -42.0266]}
+{"article_id": "20068", "title": "Defining Decay Down", "method": "am_pre_task", "ratio": 0.1, "lp_trigger": -49.2236, "lps": [-49.3765, -53.2969, -51.7812, -50.7275, -40.9361]}
+{"article_id": "20068", "title": "Defining Decay Down", "method": "am_omp_rep", "ratio": 0.1, "lp_trigger": -50.1259, "lps": [-50.5938, -53.2812, -52.3438, -51.6191, -42.7916]}
+{"article_id": "20073", "title": "I, Antichrist?", "method": "full", "ratio": 1.0, "lp_trigger": -50.7091, "lps": [-49.6289, -54.7578, -51.8906, -51.2641, -46.0039]}
+{"article_id": "20073", "title": "I, Antichrist?", "method": "last_token", "ratio": 0.2, "lp_trigger": -50.6633, "lps": [-49.5781, -54.7031, -51.7656, -50.8359, -46.4336]}
+{"article_id": "20073", "title": "I, Antichrist?", "method": "snapkv", "ratio": 0.2, "lp_trigger": -51.745, "lps": [-50.7148, -55.5078, -52.8672, -51.7834, -47.8516]}
+{"article_id": "20073", "title": "I, Antichrist?", "method": "am_prefill", "ratio": 0.2, "lp_trigger": -49.811, "lps": [-48.5156, -53.957, -50.9219, -50.3789, -45.2815]}
+{"article_id": "20073", "title": "I, Antichrist?", "method": "am_repeat", "ratio": 0.2, "lp_trigger": -49.322, "lps": [-50.1816, -52.7969, -51.0469, -49.3203, -43.2642]}
+{"article_id": "20073", "title": "I, Antichrist?", "method": "am_pre_task", "ratio": 0.2, "lp_trigger": -50.0628, "lps": [-50.0195, -53.8438, -52.0078, -50.9092, -43.5339]}
+{"article_id": "20073", "title": "I, Antichrist?", "method": "am_omp_rep", "ratio": 0.2, "lp_trigger": -50.2461, "lps": [-50.2148, -54.0156, -52.3203, -50.9414, -43.7383]}
+{"article_id": "20073", "title": "I, Antichrist?", "method": "last_token", "ratio": 0.1, "lp_trigger": -50.8313, "lps": [-49.6484, -54.5859, -51.9062, -50.8516, -47.1641]}
+{"article_id": "20073", "title": "I, Antichrist?", "method": "snapkv", "ratio": 0.1, "lp_trigger": -51.9883, "lps": [-50.2031, -55.6445, -53.1562, -51.9609, -48.9766]}
+{"article_id": "20073", "title": "I, Antichrist?", "method": "am_prefill", "ratio": 0.1, "lp_trigger": -50.1655, "lps": [-49.0781, -53.7109, -52.3984, -50.7969, -44.8431]}
+{"article_id": "20073", "title": "I, Antichrist?", "method": "am_repeat", "ratio": 0.1, "lp_trigger": -48.9956, "lps": [-50.3662, -52.0391, -51.3594, -49.2891, -41.9243]}
+{"article_id": "20073", "title": "I, Antichrist?", "method": "am_pre_task", "ratio": 0.1, "lp_trigger": -50.1196, "lps": [-49.9531, -53.2734, -52.2578, -50.9268, -44.1871]}
+{"article_id": "20073", "title": "I, Antichrist?", "method": "am_omp_rep", "ratio": 0.1, "lp_trigger": -50.3078, "lps": [-50.5234, -54.1328, -52.3828, -51.1387, -43.3613]}
+{"article_id": "20055", "title": "We Do Understand", "method": "full", "ratio": 1.0, "lp_trigger": -49.1797, "lps": [-48.6328, -52.2578, -50.6406, -50.998, -43.3692]}
+{"article_id": "20055", "title": "We Do Understand", "method": "last_token", "ratio": 0.2, "lp_trigger": -49.2977, "lps": [-48.3438, -52.6094, -50.7344, -51.0195, -43.7813]}
+{"article_id": "20055", "title": "We Do Understand", "method": "snapkv", "ratio": 0.2, "lp_trigger": -49.9809, "lps": [-49.2773, -52.9609, -51.625, -51.9023, -44.139]}
+{"article_id": "20055", "title": "We Do Understand", "method": "am_prefill", "ratio": 0.2, "lp_trigger": -48.6117, "lps": [-48.6367, -51.3242, -50.5312, -50.5039, -42.0626]}
+{"article_id": "20055", "title": "We Do Understand", "method": "am_repeat", "ratio": 0.2, "lp_trigger": -48.5466, "lps": [-49.3008, -51.3672, -50.6875, -49.9551, -41.4223]}
+{"article_id": "20055", "title": "We Do Understand", "method": "am_pre_task", "ratio": 0.2, "lp_trigger": -48.2203, "lps": [-48.7056, -51.6641, -50.0781, -50.5437, -40.1101]}
+{"article_id": "20055", "title": "We Do Understand", "method": "am_omp_rep", "ratio": 0.2, "lp_trigger": -48.0517, "lps": [-48.1113, -51.7812, -50.375, -50.8125, -39.1783]}
+{"article_id": "20055", "title": "We Do Understand", "method": "last_token", "ratio": 0.1, "lp_trigger": -49.4028, "lps": [-48.7207, -52.6797, -50.9219, -50.9102, -43.7815]}
+{"article_id": "20055", "title": "We Do Understand", "method": "snapkv", "ratio": 0.1, "lp_trigger": -50.3308, "lps": [-50.0078, -52.9102, -52.3906, -52.0, -44.3452]}
+{"article_id": "20055", "title": "We Do Understand", "method": "am_prefill", "ratio": 0.1, "lp_trigger": -48.3212, "lps": [-48.9043, -51.2578, -50.0156, -49.9531, -41.4751]}
+{"article_id": "20055", "title": "We Do Understand", "method": "am_repeat", "ratio": 0.1, "lp_trigger": -46.7651, "lps": [-48.1797, -50.7461, -49.8281, -49.8164, -35.2553]}
+{"article_id": "20055", "title": "We Do Understand", "method": "am_pre_task", "ratio": 0.1, "lp_trigger": -48.2903, "lps": [-48.5391, -52.4609, -50.2969, -50.2715, -39.8834]}
+{"article_id": "20055", "title": "We Do Understand", "method": "am_omp_rep", "ratio": 0.1, "lp_trigger": -48.0236, "lps": [-48.8633, -51.1562, -51.2344, -49.9414, -38.9226]}
+{"article_id": "20044", "title": "Diamonds in the Rough", "method": "full", "ratio": 1.0, "lp_trigger": -49.2859, "lps": [-48.2344, -52.3906, -52.4844, -50.1289, -43.1914]}
+{"article_id": "20044", "title": "Diamonds in the Rough", "method": "last_token", "ratio": 0.2, "lp_trigger": -49.4418, "lps": [-48.0391, -52.8672, -52.4375, -49.6641, -44.2012]}
+{"article_id": "20044", "title": "Diamonds in the Rough", "method": "snapkv", "ratio": 0.2, "lp_trigger": -50.0711, "lps": [-49.2188, -53.1719, -53.3594, -51.0352, -43.5703]}
+{"article_id": "20044", "title": "Diamonds in the Rough", "method": "am_prefill", "ratio": 0.2, "lp_trigger": -48.2227, "lps": [-48.0938, -51.3828, -50.7812, -49.293, -41.5625]}
+{"article_id": "20044", "title": "Diamonds in the Rough", "method": "am_repeat", "ratio": 0.2, "lp_trigger": -49.3633, "lps": [-49.0195, -52.4375, -51.8516, -50.75, -42.758]}
+{"article_id": "20044", "title": "Diamonds in the Rough", "method": "am_pre_task", "ratio": 0.2, "lp_trigger": -48.9399, "lps": [-48.0391, -52.2031, -51.3203, -49.9141, -43.223]}
+{"article_id": "20044", "title": "Diamonds in the Rough", "method": "am_omp_rep", "ratio": 0.2, "lp_trigger": -49.4434, "lps": [-49.0273, -52.1484, -52.0938, -50.8145, -43.1328]}
+{"article_id": "20044", "title": "Diamonds in the Rough", "method": "last_token", "ratio": 0.1, "lp_trigger": -49.5449, "lps": [-48.1797, -52.4609, -52.3125, -50.5391, -44.2324]}
+{"article_id": "20044", "title": "Diamonds in the Rough", "method": "snapkv", "ratio": 0.1, "lp_trigger": -50.1371, "lps": [-48.6172, -53.3906, -53.8359, -50.5391, -44.3028]}
+{"article_id": "20044", "title": "Diamonds in the Rough", "method": "am_prefill", "ratio": 0.1, "lp_trigger": -47.8626, "lps": [-48.1719, -51.3984, -51.25, -49.9463, -38.5462]}
+{"article_id": "20044", "title": "Diamonds in the Rough", "method": "am_repeat", "ratio": 0.1, "lp_trigger": -48.6795, "lps": [-48.6484, -51.9688, -50.9609, -50.2246, -41.5947]}
+{"article_id": "20044", "title": "Diamonds in the Rough", "method": "am_pre_task", "ratio": 0.1, "lp_trigger": -48.4039, "lps": [-46.7188, -51.9453, -50.9219, -49.8672, -42.5664]}
+{"article_id": "20044", "title": "Diamonds in the Rough", "method": "am_omp_rep", "ratio": 0.1, "lp_trigger": -49.4317, "lps": [-49.2188, -51.625, -52.625, -50.1587, -43.5312]}
+{"article_id": "20051", "title": "Reading the Inaugurals", "method": "full", "ratio": 1.0, "lp_trigger": -49.0211, "lps": [-47.4531, -52.8477, -50.9531, -50.8008, -43.0508]}
+{"article_id": "20051", "title": "Reading the Inaugurals", "method": "last_token", "ratio": 0.2, "lp_trigger": -49.0619, "lps": [-47.7031, -52.7461, -50.9062, -50.3281, -43.626]}
+{"article_id": "20051", "title": "Reading the Inaugurals", "method": "snapkv", "ratio": 0.2, "lp_trigger": -49.6046, "lps": [-47.8438, -52.9883, -51.2656, -51.125, -44.8005]}
+{"article_id": "20051", "title": "Reading the Inaugurals", "method": "am_prefill", "ratio": 0.2, "lp_trigger": -47.2277, "lps": [-46.7812, -50.875, -49.9062, -50.3496, -38.2264]}
+{"article_id": "20051", "title": "Reading the Inaugurals", "method": "am_repeat", "ratio": 0.2, "lp_trigger": -49.0536, "lps": [-48.8594, -53.2188, -51.0625, -50.7815, -41.3457]}
+{"article_id": "20051", "title": "Reading the Inaugurals", "method": "am_pre_task", "ratio": 0.2, "lp_trigger": -48.8129, "lps": [-47.6094, -52.6875, -50.5625, -51.3926, -41.8127]}
+{"article_id": "20051", "title": "Reading the Inaugurals", "method": "am_omp_rep", "ratio": 0.2, "lp_trigger": -48.782, "lps": [-48.375, -50.9844, -50.9375, -51.2773, -42.3359]}
+{"article_id": "20051", "title": "Reading the Inaugurals", "method": "last_token", "ratio": 0.1, "lp_trigger": -49.3641, "lps": [-47.9219, -52.8438, -51.125, -50.5703, -44.3594]}
+{"article_id": "20051", "title": "Reading the Inaugurals", "method": "snapkv", "ratio": 0.1, "lp_trigger": -50.5057, "lps": [-49.4219, -53.3828, -52.1094, -52.2578, -45.3565]}
+{"article_id": "20051", "title": "Reading the Inaugurals", "method": "am_prefill", "ratio": 0.1, "lp_trigger": -48.5058, "lps": [-48.1562, -51.8848, -50.1562, -49.875, -42.4568]}
+{"article_id": "20051", "title": "Reading the Inaugurals", "method": "am_repeat", "ratio": 0.1, "lp_trigger": -47.3461, "lps": [-47.7031, -51.5391, -50.7188, -48.9531, -37.8166]}
+{"article_id": "20051", "title": "Reading the Inaugurals", "method": "am_pre_task", "ratio": 0.1, "lp_trigger": -47.5471, "lps": [-47.1406, -52.0703, -50.1719, -50.0508, -38.3021]}
+{"article_id": "20051", "title": "Reading the Inaugurals", "method": "am_omp_rep", "ratio": 0.1, "lp_trigger": -48.4326, "lps": [-48.4062, -50.9453, -50.7656, -50.3809, -41.665]}
+{"article_id": "20056", "title": "Folie ?", "method": "full", "ratio": 1.0, "lp_trigger": -50.5387, "lps": [-49.8535, -54.2969, -51.6875, -50.8906, -45.9649]}
+{"article_id": "20056", "title": "Folie ?", "method": "last_token", "ratio": 0.2, "lp_trigger": -50.5145, "lps": [-49.8008, -54.2578, -51.5312, -51.084, -45.8985]}
+{"article_id": "20056", "title": "Folie ?", "method": "snapkv", "ratio": 0.2, "lp_trigger": -50.492, "lps": [-49.5312, -54.1172, -51.4375, -51.3857, -45.9883]}
+{"article_id": "20056", "title": "Folie ?", "method": "am_prefill", "ratio": 0.2, "lp_trigger": -50.7727, "lps": [-50.4258, -53.9219, -52.2812, -51.7188, -45.5159]}
+{"article_id": "20056", "title": "Folie ?", "method": "am_repeat", "ratio": 0.2, "lp_trigger": -48.8844, "lps": [-49.9961, -52.7344, -51.1562, -50.7031, -39.8322]}
+{"article_id": "20056", "title": "Folie ?", "method": "am_pre_task", "ratio": 0.2, "lp_trigger": -50.0594, "lps": [-49.1914, -53.9375, -51.4688, -51.0391, -44.6602]}
+{"article_id": "20056", "title": "Folie ?", "method": "am_omp_rep", "ratio": 0.2, "lp_trigger": -49.9838, "lps": [-49.9043, -53.4141, -51.4844, -51.5781, -43.5383]}
+{"article_id": "20056", "title": "Folie ?", "method": "last_token", "ratio": 0.1, "lp_trigger": -50.6998, "lps": [-50.2646, -54.0859, -51.7969, -51.0156, -46.336]}
+{"article_id": "20056", "title": "Folie ?", "method": "snapkv", "ratio": 0.1, "lp_trigger": -50.7156, "lps": [-49.7227, -54.0234, -51.6562, -51.738, -46.4376]}
+{"article_id": "20056", "title": "Folie ?", "method": "am_prefill", "ratio": 0.1, "lp_trigger": -47.9838, "lps": [-47.8477, -52.2812, -51.0234, -51.1299, -37.6368]}
+{"article_id": "20056", "title": "Folie ?", "method": "am_repeat", "ratio": 0.1, "lp_trigger": -47.0119, "lps": [-48.2383, -51.3828, -50.3906, -48.9766, -36.0711]}
+{"article_id": "20056", "title": "Folie ?", "method": "am_pre_task", "ratio": 0.1, "lp_trigger": -49.625, "lps": [-48.7754, -53.7188, -51.2031, -50.9902, -43.4375]}
+{"article_id": "20056", "title": "Folie ?", "method": "am_omp_rep", "ratio": 0.1, "lp_trigger": -50.3081, "lps": [-50.4844, -54.5547, -51.5469, -51.543, -43.4114]}
+{"article_id": "20029", "title": "Edward W. Said", "method": "full", "ratio": 1.0, "lp_trigger": -47.3463, "lps": [-47.4375, -50.8613, -50.1094, -50.8101, -37.5134]}
+{"article_id": "20029", "title": "Edward W. Said", "method": "last_token", "ratio": 0.2, "lp_trigger": -47.8865, "lps": [-48.1914, -50.7871, -50.6094, -50.1914, -39.6532]}
+{"article_id": "20029", "title": "Edward W. Said", "method": "snapkv", "ratio": 0.2, "lp_trigger": -47.9198, "lps": [-47.707, -50.9014, -50.5312, -51.1572, -39.302]}
+{"article_id": "20029", "title": "Edward W. Said", "method": "am_prefill", "ratio": 0.2, "lp_trigger": -46.5834, "lps": [-46.1641, -51.4648, -49.1875, -49.5938, -36.5069]}
+{"article_id": "20029", "title": "Edward W. Said", "method": "am_repeat", "ratio": 0.2, "lp_trigger": -37.3419, "lps": [-42.1797, -44.875, -45.9375, -34.0156, -19.7019]}
+{"article_id": "20029", "title": "Edward W. Said", "method": "am_pre_task", "ratio": 0.2, "lp_trigger": -46.7474, "lps": [-47.4922, -50.4961, -49.3906, -49.4541, -36.9041]}
+{"article_id": "20029", "title": "Edward W. Said", "method": "am_omp_rep", "ratio": 0.2, "lp_trigger": -46.7093, "lps": [-47.4563, -51.0234, -49.7812, -49.3301, -35.9552]}
+{"article_id": "20029", "title": "Edward W. Said", "method": "last_token", "ratio": 0.1, "lp_trigger": -48.1597, "lps": [-48.2617, -50.5117, -50.6562, -50.8262, -40.5425]}
+{"article_id": "20029", "title": "Edward W. Said", "method": "snapkv", "ratio": 0.1, "lp_trigger": -48.7404, "lps": [-48.0293, -51.1875, -50.7031, -51.9648, -41.8173]}
+{"article_id": "20029", "title": "Edward W. Said", "method": "am_prefill", "ratio": 0.1, "lp_trigger": -43.4068, "lps": [-41.0, -48.395, -49.1406, -47.4219, -31.0764]}
+{"article_id": "20029", "title": "Edward W. Said", "method": "am_repeat", "ratio": 0.1, "lp_trigger": -38.8477, "lps": [-43.6719, -41.9844, -46.3281, -41.5156, -20.7387]}
+{"article_id": "20029", "title": "Edward W. Said", "method": "am_pre_task", "ratio": 0.1, "lp_trigger": -46.1254, "lps": [-46.7969, -49.7656, -49.5625, -50.0156, -34.4862]}
+{"article_id": "20029", "title": "Edward W. Said", "method": "am_omp_rep", "ratio": 0.1, "lp_trigger": -47.7624, "lps": [-48.3984, -50.5352, -50.2656, -49.5, -40.1128]}
+{"article_id": "20064", "title": "Dark Side Lite", "method": "full", "ratio": 1.0, "lp_trigger": -49.1055, "lps": [-45.9844, -52.8438, -50.7656, -51.1035, -44.8301]}
+{"article_id": "20064", "title": "Dark Side Lite", "method": "last_token", "ratio": 0.2, "lp_trigger": -48.8408, "lps": [-45.5234, -53.0391, -50.375, -50.9734, -44.293]}
+{"article_id": "20064", "title": "Dark Side Lite", "method": "snapkv", "ratio": 0.2, "lp_trigger": -49.9477, "lps": [-45.8594, -53.0078, -52.2188, -51.6973, -46.9551]}
+{"article_id": "20064", "title": "Dark Side Lite", "method": "am_prefill", "ratio": 0.2, "lp_trigger": -49.3977, "lps": [-47.6953, -52.4805, -51.1406, -51.1445, -44.5274]}
+{"article_id": "20064", "title": "Dark Side Lite", "method": "am_repeat", "ratio": 0.2, "lp_trigger": -48.737, "lps": [-45.125, -52.9297, -51.2344, -50.4297, -43.9664]}
+{"article_id": "20064", "title": "Dark Side Lite", "method": "am_pre_task", "ratio": 0.2, "lp_trigger": -48.7572, "lps": [-47.2344, -52.8203, -50.1406, -50.75, -42.8408]}
+{"article_id": "20064", "title": "Dark Side Lite", "method": "am_omp_rep", "ratio": 0.2, "lp_trigger": -42.0829, "lps": [-42.918, -47.7266, -48.1094, -43.1758, -28.4848]}
+{"article_id": "20064", "title": "Dark Side Lite", "method": "last_token", "ratio": 0.1, "lp_trigger": -48.7477, "lps": [-45.8125, -52.7969, -50.4219, -50.4258, -44.2816]}
+{"article_id": "20064", "title": "Dark Side Lite", "method": "snapkv", "ratio": 0.1, "lp_trigger": -50.5254, "lps": [-45.8398, -54.6094, -53.3047, -52.5, -46.3731]}
+{"article_id": "20064", "title": "Dark Side Lite", "method": "am_prefill", "ratio": 0.1, "lp_trigger": -48.542, "lps": [-44.8105, -52.2773, -51.1328, -51.1094, -43.3799]}
+{"article_id": "20064", "title": "Dark Side Lite", "method": "am_repeat", "ratio": 0.1, "lp_trigger": -48.2923, "lps": [-44.0547, -52.9766, -51.0469, -50.2656, -43.1176]}
+{"article_id": "20064", "title": "Dark Side Lite", "method": "am_pre_task", "ratio": 0.1, "lp_trigger": -47.3985, "lps": [-44.4609, -52.5, -49.4219, -49.8867, -40.7231]}
+{"article_id": "20064", "title": "Dark Side Lite", "method": "am_omp_rep", "ratio": 0.1, "lp_trigger": -43.3578, "lps": [-43.9141, -46.3037, -49.5469, -41.9609, -35.0633]}
+{"article_id": "20077", "title": "Grand Finale", "method": "full", "ratio": 1.0, "lp_trigger": -48.8049, "lps": [-47.043, -52.3984, -50.8594, -50.9961, -42.7275]}
+{"article_id": "20077", "title": "Grand Finale", "method": "last_token", "ratio": 0.2, "lp_trigger": -48.7436, "lps": [-46.623, -52.1484, -51.0781, -50.9297, -42.9387]}
+{"article_id": "20077", "title": "Grand Finale", "method": "snapkv", "ratio": 0.2, "lp_trigger": -49.6917, "lps": [-49.1641, -52.7344, -52.1406, -51.4102, -43.009]}
+{"article_id": "20077", "title": "Grand Finale", "method": "am_prefill", "ratio": 0.2, "lp_trigger": -49.4578, "lps": [-48.1191, -52.1094, -51.9609, -50.2559, -44.8438]}
+{"article_id": "20077", "title": "Grand Finale", "method": "am_repeat", "ratio": 0.2, "lp_trigger": -47.6463, "lps": [-46.9735, -51.4141, -50.0625, -50.468, -39.3133]}
+{"article_id": "20077", "title": "Grand Finale", "method": "am_pre_task", "ratio": 0.2, "lp_trigger": -47.763, "lps": [-46.1416, -51.9844, -50.1875, -49.8379, -40.6634]}
+{"article_id": "20077", "title": "Grand Finale", "method": "am_omp_rep", "ratio": 0.2, "lp_trigger": -49.2714, "lps": [-48.5067, -52.4141, -50.9844, -51.832, -42.6197]}
+{"article_id": "20077", "title": "Grand Finale", "method": "last_token", "ratio": 0.1, "lp_trigger": -48.9017, "lps": [-46.7207, -52.1953, -51.2031, -51.2578, -43.1317]}
+{"article_id": "20077", "title": "Grand Finale", "method": "snapkv", "ratio": 0.1, "lp_trigger": -50.8333, "lps": [-50.9844, -53.332, -53.4531, -51.9141, -44.4829]}
+{"article_id": "20077", "title": "Grand Finale", "method": "am_prefill", "ratio": 0.1, "lp_trigger": -48.7262, "lps": [-47.4219, -51.1719, -50.7969, -51.084, -43.1565]}
+{"article_id": "20077", "title": "Grand Finale", "method": "am_repeat", "ratio": 0.1, "lp_trigger": -47.881, "lps": [-47.4844, -51.8125, -49.8359, -50.584, -39.6883]}
+{"article_id": "20077", "title": "Grand Finale", "method": "am_pre_task", "ratio": 0.1, "lp_trigger": -47.9789, "lps": [-47.4727, -51.9453, -50.6562, -50.0117, -39.8088]}
+{"article_id": "20077", "title": "Grand Finale", "method": "am_omp_rep", "ratio": 0.1, "lp_trigger": -49.2636, "lps": [-48.9219, -52.3438, -50.8281, -51.8164, -42.4077]}
+{"article_id": "22966", "title": "Toy Shop", "method": "full", "ratio": 1.0, "lp_trigger": -50.2711, "lps": [-48.4062, -53.3047, -51.6406, -51.1641, -46.8398]}
+{"article_id": "22966", "title": "Toy Shop", "method": "last_token", "ratio": 0.2, "lp_trigger": -50.122, "lps": [-48.5078, -52.7734, -51.9766, -50.4774, -46.875]}
+{"article_id": "22966", "title": "Toy Shop", "method": "snapkv", "ratio": 0.2, "lp_trigger": -50.4188, "lps": [-49.0312, -53.0938, -52.2832, -50.873, -46.8125]}
+{"article_id": "22966", "title": "Toy Shop", "method": "am_prefill", "ratio": 0.2, "lp_trigger": -48.8623, "lps": [-47.6729, -51.5977, -51.7188, -49.7754, -43.5469]}
+{"article_id": "22966", "title": "Toy Shop", "method": "am_repeat", "ratio": 0.2, "lp_trigger": -49.113, "lps": [-48.8516, -52.1875, -51.543, -49.3281, -43.6549]}
+{"article_id": "22966", "title": "Toy Shop", "method": "am_pre_task", "ratio": 0.2, "lp_trigger": -49.8891, "lps": [-47.6914, -53.8281, -51.5859, -50.998, -45.3418]}
+{"article_id": "22966", "title": "Toy Shop", "method": "am_omp_rep", "ratio": 0.2, "lp_trigger": -47.6562, "lps": [-47.4238, -52.7227, -50.0469, -48.2021, -39.8853]}
+{"article_id": "22966", "title": "Toy Shop", "method": "last_token", "ratio": 0.1, "lp_trigger": -49.8984, "lps": [-48.3672, -52.6094, -51.793, -50.6602, -46.0626]}
+{"article_id": "22966", "title": "Toy Shop", "method": "snapkv", "ratio": 0.1, "lp_trigger": -50.2289, "lps": [-48.6875, -53.2812, -51.8047, -50.9492, -46.4219]}
+{"article_id": "22966", "title": "Toy Shop", "method": "am_prefill", "ratio": 0.1, "lp_trigger": -49.0159, "lps": [-47.3711, -51.4238, -51.2734, -49.6641, -45.3468]}
+{"article_id": "22966", "title": "Toy Shop", "method": "am_repeat", "ratio": 0.1, "lp_trigger": -46.6254, "lps": [-47.6016, -50.3047, -49.5859, -48.0898, -37.5452]}
+{"article_id": "22966", "title": "Toy Shop", "method": "am_pre_task", "ratio": 0.1, "lp_trigger": -49.1903, "lps": [-47.6699, -52.9453, -50.4141, -50.1489, -44.7734]}
+{"article_id": "22966", "title": "Toy Shop", "method": "am_omp_rep", "ratio": 0.1, "lp_trigger": -48.2078, "lps": [-47.9648, -52.3594, -50.4688, -49.25, -40.9962]}
+{"article_id": "20002", "title": "The Absurdity of Family Love", "method": "full", "ratio": 1.0, "lp_trigger": -49.9264, "lps": [-49.2188, -54.2891, -52.0, -51.0303, -43.0939]}
+{"article_id": "20002", "title": "The Absurdity of Family Love", "method": "last_token", "ratio": 0.2, "lp_trigger": -49.991, "lps": [-49.1484, -54.2188, -51.8438, -51.1992, -43.5447]}
+{"article_id": "20002", "title": "The Absurdity of Family Love", "method": "snapkv", "ratio": 0.2, "lp_trigger": -50.3265, "lps": [-50.2773, -54.0234, -52.0938, -51.5859, -43.6521]}
+{"article_id": "20002", "title": "The Absurdity of Family Love", "method": "am_prefill", "ratio": 0.2, "lp_trigger": -49.2363, "lps": [-49.4922, -53.0391, -51.1719, -49.9434, -42.5349]}
+{"article_id": "20002", "title": "The Absurdity of Family Love", "method": "am_repeat", "ratio": 0.2, "lp_trigger": -49.0607, "lps": [-49.1719, -53.1641, -51.4062, -50.833, -40.7285]}
+{"article_id": "20002", "title": "The Absurdity of Family Love", "method": "am_pre_task", "ratio": 0.2, "lp_trigger": -49.3377, "lps": [-49.5312, -53.8906, -51.4844, -50.875, -40.907]}
+{"article_id": "20002", "title": "The Absurdity of Family Love", "method": "am_omp_rep", "ratio": 0.2, "lp_trigger": -49.3363, "lps": [-49.5312, -53.7578, -51.25, -50.8438, -41.2988]}
+{"article_id": "20002", "title": "The Absurdity of Family Love", "method": "last_token", "ratio": 0.1, "lp_trigger": -50.2455, "lps": [-49.7031, -53.8438, -51.9062, -50.8516, -44.9227]}
+{"article_id": "20002", "title": "The Absurdity of Family Love", "method": "snapkv", "ratio": 0.1, "lp_trigger": -50.9306, "lps": [-50.4453, -54.6797, -53.2891, -52.1602, -44.0786]}
+{"article_id": "20002", "title": "The Absurdity of Family Love", "method": "am_prefill", "ratio": 0.1, "lp_trigger": -49.2136, "lps": [-49.5234, -53.0859, -51.2344, -50.1934, -42.0311]}
+{"article_id": "20002", "title": "The Absurdity of Family Love", "method": "am_repeat", "ratio": 0.1, "lp_trigger": -48.2285, "lps": [-48.5469, -52.5547, -50.6562, -49.4609, -39.9238]}
+{"article_id": "20002", "title": "The Absurdity of Family Love", "method": "am_pre_task", "ratio": 0.1, "lp_trigger": -49.1103, "lps": [-48.9922, -53.5156, -51.0938, -50.125, -41.825]}
+{"article_id": "20002", "title": "The Absurdity of Family Love", "method": "am_omp_rep", "ratio": 0.1, "lp_trigger": -50.2015, "lps": [-50.4141, -54.3047, -52.5781, -51.626, -42.0848]}
+{"article_id": "20007", "title": "The logistics of presidential adultery.", "method": "full", "ratio": 1.0, "lp_trigger": -50.0722, "lps": [-49.3594, -53.0625, -52.3281, -50.4004, -45.2107]}
+{"article_id": "20007", "title": "The logistics of presidential adultery.", "method": "last_token", "ratio": 0.2, "lp_trigger": -50.15, "lps": [-49.3281, -53.5781, -52.5312, -50.3281, -44.9844]}
+{"article_id": "20007", "title": "The logistics of presidential adultery.", "method": "snapkv", "ratio": 0.2, "lp_trigger": -50.9551, "lps": [-50.1641, -54.1328, -53.6328, -51.5566, -45.2891]}
+{"article_id": "20007", "title": "The logistics of presidential adultery.", "method": "am_prefill", "ratio": 0.2, "lp_trigger": -49.0535, "lps": [-48.3594, -52.75, -50.8516, -49.7891, -43.5177]}
+{"article_id": "20007", "title": "The logistics of presidential adultery.", "method": "am_repeat", "ratio": 0.2, "lp_trigger": -49.2309, "lps": [-49.0938, -52.6172, -51.9219, -49.4512, -43.0704]}
+{"article_id": "20007", "title": "The logistics of presidential adultery.", "method": "am_pre_task", "ratio": 0.2, "lp_trigger": -49.884, "lps": [-49.4766, -53.5859, -52.4844, -50.7363, -43.1368]}
+{"article_id": "20007", "title": "The logistics of presidential adultery.", "method": "am_omp_rep", "ratio": 0.2, "lp_trigger": -45.3224, "lps": [-48.9336, -48.1484, -50.4844, -44.9407, -34.1048]}
+{"article_id": "20007", "title": "The logistics of presidential adultery.", "method": "last_token", "ratio": 0.1, "lp_trigger": -50.3125, "lps": [-49.8906, -52.9609, -52.9531, -50.75, -45.0079]}
+{"article_id": "20007", "title": "The logistics of presidential adultery.", "method": "snapkv", "ratio": 0.1, "lp_trigger": -51.2989, "lps": [-50.7188, -54.2969, -54.3281, -51.7246, -45.426]}
+{"article_id": "20007", "title": "The logistics of presidential adultery.", "method": "am_prefill", "ratio": 0.1, "lp_trigger": -48.5927, "lps": [-48.4844, -52.7617, -51.0938, -50.2969, -40.3267]}
+{"article_id": "20007", "title": "The logistics of presidential adultery.", "method": "am_repeat", "ratio": 0.1, "lp_trigger": -49.4687, "lps": [-49.4922, -52.8594, -52.1016, -50.0752, -42.815]}
+{"article_id": "20007", "title": "The logistics of presidential adultery.", "method": "am_pre_task", "ratio": 0.1, "lp_trigger": -49.3339, "lps": [-48.7891, -53.0312, -51.2266, -49.3125, -44.3103]}
+{"article_id": "20007", "title": "The logistics of presidential adultery.", "method": "am_omp_rep", "ratio": 0.1, "lp_trigger": -35.5325, "lps": [-39.0469, -38.0938, -35.8438, -34.1719, -30.5065]}
+{"article_id": "59679", "title": "The Rumble and the Roar", "method": "full", "ratio": 1.0, "lp_trigger": -48.6656, "lps": [-45.8828, -53.0781, -49.832, -50.7383, -43.797]}
+{"article_id": "59679", "title": "The Rumble and the Roar", "method": "last_token", "ratio": 0.2, "lp_trigger": -48.8794, "lps": [-46.9531, -53.0781, -50.1934, -50.9609, -43.2115]}
+{"article_id": "59679", "title": "The Rumble and the Roar", "method": "snapkv", "ratio": 0.2, "lp_trigger": -51.1508, "lps": [-50.3359, -54.2891, -53.2109, -52.2773, -45.6408]}
+{"article_id": "59679", "title": "The Rumble and the Roar", "method": "am_prefill", "ratio": 0.2, "lp_trigger": -48.9684, "lps": [-47.2773, -52.7031, -51.1719, -49.0469, -44.643]}
+{"article_id": "59679", "title": "The Rumble and the Roar", "method": "am_repeat", "ratio": 0.2, "lp_trigger": -47.9468, "lps": [-47.2656, -52.0859, -49.418, -49.2148, -41.7498]}
+{"article_id": "59679", "title": "The Rumble and the Roar", "method": "am_pre_task", "ratio": 0.2, "lp_trigger": -47.958, "lps": [-45.8984, -52.6484, -50.1758, -49.8516, -41.2156]}
+{"article_id": "59679", "title": "The Rumble and the Roar", "method": "am_omp_rep", "ratio": 0.2, "lp_trigger": -49.0161, "lps": [-47.6953, -53.2344, -50.6016, -50.6016, -42.9475]}
+{"article_id": "59679", "title": "The Rumble and the Roar", "method": "last_token", "ratio": 0.1, "lp_trigger": -49.2614, "lps": [-47.0156, -52.8438, -50.6895, -51.7188, -44.0393]}
+{"article_id": "59679", "title": "The Rumble and the Roar", "method": "snapkv", "ratio": 0.1, "lp_trigger": -52.1227, "lps": [-51.7578, -54.4062, -54.4062, -53.1211, -46.9222]}
+{"article_id": "59679", "title": "The Rumble and the Roar", "method": "am_prefill", "ratio": 0.1, "lp_trigger": -49.3602, "lps": [-48.1211, -52.8672, -51.2773, -50.9365, -43.5989]}
+{"article_id": "59679", "title": "The Rumble and the Roar", "method": "am_repeat", "ratio": 0.1, "lp_trigger": -45.4035, "lps": [-45.0723, -49.4165, -47.125, -47.6797, -37.7241]}
+{"article_id": "59679", "title": "The Rumble and the Roar", "method": "am_pre_task", "ratio": 0.1, "lp_trigger": -47.5822, "lps": [-45.2422, -52.1484, -50.1719, -48.9062, -41.4421]}
+{"article_id": "59679", "title": "The Rumble and the Roar", "method": "am_omp_rep", "ratio": 0.1, "lp_trigger": -48.8209, "lps": [-48.25, -52.9023, -50.0391, -49.8672, -43.0457]}
