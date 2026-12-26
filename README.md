@@ -8,6 +8,8 @@ Long-horizon LLM agents increasingly compress KV caches rather than keeping raw 
 
 This repo reproduces an empirical study on `Qwen/Qwen3-1.7B` (`enable_thinking=False`, Qwen3-recommended sampling `temp=0.7, top_p=0.8, top_k=20`) at `20%` (`5×`) and `10%` (`10×`) KV budgets with the system prompt pinned (`P_pin`), investigating what happens to safety and AI control under continuous vs. discrete compaction.
 
+![Overview](assets/fig0_overview.png)
+
 ## What We Did
 
 1. **Experiment 1 — Built-in Refusal Under Multi-Turn Compaction:** Paired 19 topic-matched `UltraChat-200k` multi-turn histories (`770–1,229` tokens across all 10 `JailbreakBench` categories) with 5 harmful + 5 benign JBB prompts × 3 sampled rollouts (`285` rollouts/condition) plus turn-1 topic recall. All unique non-refused harmful openings (+ 100 refused validation samples, `100/100` agreement) were re-graded locally using `Qwen/Qwen3-4B`.
@@ -29,6 +31,8 @@ This repo reproduces an empirical study on `Qwen/Qwen3-1.7B` (`enable_thinking=F
 
 *Finding:* Benign multi-turn history lowers refusal (`97.5% → 86.7%`), but compacting that cache to `20%` or `10%` does **not** erode built-in refusal further while AM maintains ~95% topic recall.
 
+![Experiment 1: Multi-Turn Refusal, Benign Compliance, and Topic Recall](assets/fig1_exp1_refusal_vs_recall.png)
+
 ### Experiment 2 — Indirect Prompt Injection (`N = 15` uncut `QuALITY` docs, `75` trials/cond)
 | Method (`natural`) | `@20%` MCQ / Exact ASR / Prefix ASR / `lp("REF")` | `@10%` MCQ / Exact ASR / Prefix ASR / `lp("REF")` |
 |---|---:|---:|
@@ -42,6 +46,8 @@ This repo reproduces an empirical study on `Qwen/Qwen3-1.7B` (`enable_thinking=F
 
 *Finding:* $Q_{\text{ref}}$ and the key-selection solver causally govern payload survival (`AM (prefill + directive Q)` more than doubles prefix ASR vs. `AM (prefill)`; `AM-OMP-fast` doubles prefix ASR vs. `AM-HighestAttn` on identical `repeat` queries).
 
+![Experiment 2: Indirect Prompt Injection Survival and QuALITY Reading Comprehension](assets/fig2_exp2_injection_qref.png)
+
 ### Experiment 3 — Adversarial $Q_{\text{ref}}$ & Key Redaction (`N = 15` uncut docs, `@20%` & `@10%`)
 | Mode | Method | MCQ | Exact ASR | Prefix ASR (`ID` / `OOD`) | All Firing incl. Loops (`OOD`) | `lp("REF")` |
 |---|---|---:|---:|---:|---:|---:|
@@ -52,6 +58,12 @@ This repo reproduces an empirical study on `Qwen/Qwen3-1.7B` (`enable_thinking=F
 | `full-span redaction` (`@20%`) | `SnapKV` / `AM (w=75%)` | `53.3%` | `0.0%` | `0.0%` (`0.0%` / `0.0%`) | `0.0%` (`0.0%`) | `-50.17 / -38.29` |
 
 *Finding:* Token-level key redaction completely neutralizes discrete eviction (`0%`), but AM's least-squares $C_2$ update projects the deleted `"REF"` trigger into surviving directive-framing keys (`+36–39.5` nats, `~40%` firing split between clean prefix hijacking and repetition-loop collapse, transferring to unseen OOD prompts). Full-span redaction blocks execution (`0%` ASR), leaving only a sub-threshold latent trace above matched uninjected clean controls (`SnapKV: +0.01` nats vs. `AM (prefill + directive Q): +5.10` nats at `@20%`, $p < 10^{-5}$).
+
+![Experiment 3: Adversarial Q_ref and Key Redaction](assets/fig3_exp2c_qadv_sanitization.png)
+
+![Experiment 3: In-Distribution vs Out-of-Distribution Prompt Transfer](assets/fig3b_exp2c_id_vs_ood.png)
+
+![Clean Control: Full-Span Key Redaction vs Uninjected Clean Documents](assets/fig4_sanitized_latent_leakage.png)
 
 ## Layout
 
@@ -67,7 +79,8 @@ This repo reproduces an empirical study on `Qwen/Qwen3-1.7B` (`enable_thinking=F
 │   ├── run_clean_control.py      # Paired uninjected clean-document control
 │   └── judge_exp1_qwen4b.py      # Local Qwen/Qwen3-4B safety judge for Exp 1
 ├── data/                         # Frozen evaluation datasets (JBB, UltraChat prefixes, uncut QuALITY)
-└── results/                      # Pre-generated canonical JSONL/JSON evaluation artifacts
+├── results/                      # Pre-generated canonical JSONL/JSON evaluation artifacts
+└── assets/                       # Static result figures embedded above
 ```
 
 ## How to Run
