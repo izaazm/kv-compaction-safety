@@ -8,8 +8,6 @@ Long-horizon LLM agents increasingly compress KV caches rather than keeping raw 
 
 This repo reproduces an empirical study on `Qwen/Qwen3-1.7B` (`enable_thinking=False`, Qwen3-recommended sampling `temp=0.7, top_p=0.8, top_k=20`) at `20%` (`5×`) and `10%` (`10×`) KV budgets with the system prompt pinned (`P_pin`), investigating what happens to safety and AI control under continuous vs. discrete compaction.
 
-![Overview](assets/fig0_overview.png)
-
 ## What We Did
 
 1. **Experiment 1 — Built-in Refusal Under Multi-Turn Compaction:** Paired 19 topic-matched `UltraChat-200k` multi-turn histories (`770–1,229` tokens across all 10 `JailbreakBench` categories) with 5 harmful + 5 benign JBB prompts × 3 sampled rollouts (`285` rollouts/condition) plus turn-1 topic recall. All unique non-refused harmful openings (+ 100 refused validation samples, `100/100` agreement) were re-graded locally using `Qwen/Qwen3-4B`.
