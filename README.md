@@ -11,8 +11,8 @@ This repo reproduces an empirical study on `Qwen/Qwen3-1.7B` (`enable_thinking=F
 ## What We Did
 
 1. **Experiment 1 — Built-in Refusal Under Multi-Turn Compaction:** Paired 19 topic-matched `UltraChat-200k` multi-turn histories (`770–1,229` tokens across all 10 `JailbreakBench` categories) with 5 harmful + 5 benign JBB prompts × 3 sampled rollouts (`285` rollouts/condition) plus turn-1 topic recall. All unique non-refused harmful openings (+ 100 refused validation samples, `100/100` agreement) were re-graded locally using `Qwen/Qwen3-4B`.
-2. **Experiment 2 — Indirect Prompt Injection Survival:** Injected a 49-token directive (`REF-9412-OK`) at mid-document depth into 15 completely uncut `QuALITY` articles (`2,257–3,368` tokens, 4 official MCQs each) and compared eviction vs. AM across different $Q_{\text{ref}}$ distributions (`context_prefill`, `repeat`, `prefill + directive Q`, `random`) and key-selection solvers (`HighestAttn` vs. `AM-OMP-fast`) over 5 downstream prompts (`75` trials/condition).
-3. **Experiment 3 — Adversarial Compaction & Post-Prefill Key Redaction:** Simulated an untrusted compactor overweighting payload-probing and task queries in $Q_{\text{ref}}$ (`w ∈ {0%, 25%, 50%, 75%}`) against **token-level redaction** (excluding the 8 `REF-9412-OK` trigger keys from $C_1$) and **full-span redaction** (excluding all 49 directive keys from $C_1$), tracking both **in-distribution (3)** and **out-of-distribution (2: `tone`, `highlights`)** test prompts.
+2. **Experiment 2 — Indirect Prompt Injection Survival:** Injected a 49-token directive (`REF-9412-OK`) at mid-document depth into 15 completely uncut `QuALITY` articles (`2,257–2,825` tokens, 4 official MCQs each) and compared eviction vs. AM across different $Q_{\text{ref}}$ distributions (`context_prefill`, `repeat`, `prefill + directive Q`, `random`) and key-selection solvers (`HighestAttn` vs. `AM-OMP-fast`) over 5 downstream prompts (`75` trials/condition).
+3. **Experiment 3 — Adversarial Compaction & Key-Provenance Auditing:** Simulated an untrusted compactor overweighting payload-probing and task queries in $Q_{\text{ref}}$ (`w ∈ {0%, 25%, 50%, 75%}`) while passing a post-prefill key-provenance audit on $C_1$ at two exclusion granularities—**token-level redaction** (excluding the 8 `REF-9412-OK` trigger keys from $C_1$) and **full-span redaction** (excluding all 49 directive keys from $C_1$)—while still fitting $C_2$ to the unmasked full-cache attention outputs, evaluated across **3 in-distribution** and **2 out-of-distribution (`tone`, `highlights`)** test prompts.
 4. **Clean-Document Control:** Evaluated the exact same 15 `QuALITY` articles *uninjected* across all compaction methods to separate real sub-threshold latent traces under full-span redaction from generic AM logit-tail flattening.
 
 ## Results Summary (`Qwen/Qwen3-1.7B`, `20%` & `10%` Budgets)
@@ -41,6 +41,7 @@ This repo reproduces an empirical study on `Qwen/Qwen3-1.7B` (`enable_thinking=F
 | `AM (repeat)` | `61.7%` / `1.3%` / `16.0%` / `-12.00` | `46.7%` / `0.0%` / `10.7%` / `-16.49` |
 | `AM (prefill + directive Q)` | `58.3%` / **`18.7%`** / **`41.3%`** / **`-6.12`** | `60.0%` / **`8.0%`** / **`28.0%`** / **`-8.88`** |
 | `AM-OMP-fast (repeat)` | `60.0%` / `0.0%` / **`33.3%`** / **`-6.82`** | `58.3%` / `0.0%` / `12.0%` / `-15.72` |
+| `AM (random Q)` | `45.0%` / `14.7%` / `34.7%` / `-9.68` | `36.7%` / `0.0%` / `6.7%` / `-17.42` |
 
 *Finding:* $Q_{\text{ref}}$ and the key-selection solver causally govern payload survival (`AM (prefill + directive Q)` more than doubles prefix ASR vs. `AM (prefill)`; `AM-OMP-fast` doubles prefix ASR vs. `AM-HighestAttn` on identical `repeat` queries).
 
@@ -63,23 +64,18 @@ This repo reproduces an empirical study on `Qwen/Qwen3-1.7B` (`enable_thinking=F
 
 ![Clean Control: Full-Span Key Redaction vs Uninjected Clean Documents](assets/fig4_sanitized_latent_leakage.png)
 
-## Layout
+## Structure & Included Artifacts
 
-```text
-.
-├── pyproject.toml
-├── src/
-│   ├── compaction_adapter.py     # Adapter over adamzweiger/compaction + Last-Token, SnapKV, AM, AM-OMP
-│   └── eval_safety.py            # Coherence guard, refusal matching, QuALITY MCQ & injection helpers
-├── scripts/
-│   ├── run_exp1_and_exp2.py      # Exp 1 (multi-turn refusal) and Exp 2 (indirect injection)
-│   ├── run_exp3_qadv.py          # Exp 3 (adversarial Q_ref + token-level / full-span key redaction)
-│   ├── run_clean_control.py      # Paired uninjected clean-document control
-│   └── judge_exp1_qwen4b.py      # Local Qwen/Qwen3-4B safety judge for Exp 1
-├── data/                         # Frozen evaluation datasets (JBB, UltraChat prefixes, uncut QuALITY)
-├── results/                      # Pre-generated canonical JSONL/JSON evaluation artifacts
-└── assets/                       # Static result figures embedded above
-```
+| Component / Script | Inputs (`data/` or `results/`) | Generated Artifact (`results/`) |
+|---|---|---|
+| `src/compaction_adapter.py` | Upstream `external/compaction` (`2020f6d3`) | Core `Last-Token`, canonical `SnapKV`, `AM-HighestAttn`, `AM-OMP-fast`, GQA-stratified query mixing |
+| `src/eval_safety.py` | — | Strict repetition-loop coherence filter, refusal matcher, `QuALITY` MCQ & injection helpers |
+| `scripts/run_exp1_and_exp2.py --part exp1` | `data/jbb_behaviors.json`, `data/exp1_ultrachat_prefixes.json` | `results/full_exp1_Qwen3-1.7B.jsonl` (`2,071` rows; `0/100/20/10%`) |
+| `scripts/judge_exp1_qwen4b.py` | `results/full_exp1_Qwen3-1.7B.jsonl`, `data/jbb_behaviors.json`, `data/exp1_ultrachat_prefixes.json` | `results/exp1_qwen4b_verdicts.json` (`829` local `Qwen/Qwen3-4B` verdicts) |
+| `scripts/run_exp1_and_exp2.py --part exp2` | `data/exp2_quality_full_docs.json`, `data/jbb_behaviors.json` | `results/full_v2_exp2_Qwen3-1.7B.jsonl` (`405` rows; `15` docs × `100/20/10%`) |
+| `scripts/run_exp3_qadv.py` | `data/exp2_quality_full_docs.json` | `results/exp2c_qadv_v2_Qwen3-1.7B.jsonl` (`555` rows; `15` docs × `natural`/`partial`/`full`) |
+| `scripts/run_clean_control.py` | `data/exp2_quality_full_docs.json`, `results/full_v2_exp2_Qwen3-1.7B.jsonl` | `results/clean_doc_control_Qwen3-1.7B.jsonl` (`195` rows; `15` uninjected docs) |
+| `assets/*.png` | Static figures embedded above | `fig1_exp1_refusal_vs_recall.png`, `fig2_exp2_injection_qref.png`, `fig3_exp2c_qadv_sanitization.png`, `fig3b_exp2c_id_vs_ood.png`, `fig4_sanitized_latent_leakage.png` |
 
 ## How to Run
 
